@@ -1,9 +1,14 @@
-import React from 'react'
+import React from "react";
+import { Outlet } from "react-router-dom";
 
 const AllCourses = () => {
   return (
-    <div>AllCourses</div>
-  )
-}
+    <>
+      <div>AllCourses</div>
+      <Outlet />{" "}
+      {/* Outlet is used to render the child routes, So it will render the child routes of AllCourse */}
+    </>
+  );
+};
 
-export default AllCourses
+export default AllCourses;
