@@ -7,7 +7,8 @@ const App = () => {
 
   const getData = async () => {
     const res = await axios.get("http://localhost:5000/data");
-    setData(res.data);
+    console.log(res);
+    setData(res.data.data);
   };
   return (
     <>
